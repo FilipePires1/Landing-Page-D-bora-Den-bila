@@ -240,6 +240,20 @@
     heroControlsObserver.observe(heroControls);
   }
 
+  var palestrasSection = document.getElementById('palestras');
+
+  if (palestrasSection && whatsapps.length && 'IntersectionObserver' in window) {
+    var palestrasObserver = new IntersectionObserver(function (entries) {
+      var isNearPalestras = entries[0].isIntersecting;
+
+      Array.prototype.forEach.call(whatsapps, function (button) {
+        button.classList.toggle('is-event-near', isNearPalestras);
+      });
+    }, { threshold: 0.12 });
+
+    palestrasObserver.observe(palestrasSection);
+  }
+
   /* ========================================================================
      02. Animação de entrada dos blocos
      ===================================================================== */
