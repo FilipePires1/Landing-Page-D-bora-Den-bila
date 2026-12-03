@@ -218,6 +218,8 @@ A pasta inteira é o site; não há build. Envie **todo o conteúdo** mantendo a
 
 O formulário depende de `assets/js/main.js`; confirme que a pasta `assets` foi enviada e que o servidor entrega `.webp`, `.woff2` e `.webmanifest` com os tipos corretos (a maioria das hospedagens já faz isso).
 
+**Cache de CSS/JS:** ao alterar `styles.css`, `legal.css`, `main.js`, `consent.js` ou `meta-pixel.js`, incremente o parâmetro `?v=` nas referências desses arquivos em todas as páginas (`?v=20261203-1`). O Cloudflare mantém assets em cache por até 4 horas; sem a nova versão, o HTML novo pode carregar o CSS antigo.
+
 ### Checklist antes de publicar
 
 - [ ] Domínio atualizado em canonical, Open Graph, JSON-LD, `sitemap.xml` e `robots.txt`
