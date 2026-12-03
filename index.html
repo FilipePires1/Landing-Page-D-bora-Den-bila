@@ -148,6 +148,25 @@
         <path d="m9 11 3 3L22 4"/>
       </g>
     </symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M8 2v4"/><path d="M16 2v4"/>
+        <rect width="18" height="18" x="3" y="4" rx="2"/>
+        <path d="M3 10h18"/>
+      </g>
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10"/>
+        <polyline points="12 6 12 12 16 14"/>
+      </g>
+    </symbol>
+    <symbol id="i-video" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/>
+        <rect x="2" y="6" width="14" height="12" rx="2"/>
+      </g>
+    </symbol>
   </svg>
 
   <header class="site-header" data-header>
@@ -195,15 +214,27 @@
                      aria-roledescription="slide" aria-label="1 de 2: Palestras">
               <div class="hero__grid">
                 <div class="hero__content">
+                  <div class="hero-event">
+                    <p class="hero-event__label">
+                      <svg class="icon" aria-hidden="true"><use href="#i-calendar"></use></svg>
+                      Próxima palestra
+                    </p>
+                    <p class="hero-event__date">09 e 10 de dezembro</p>
+                    <ul class="hero-event__topics" aria-label="Detalhes da próxima palestra">
+                      <li>20h · online e ao vivo</li>
+                      <li>Planejamento patrimonial da família</li>
+                      <li>Participação gratuita</li>
+                    </ul>
+                  </div>
+
                   <h1 class="hero__title hero__title--palestras" id="hero-title">
                     Palestras sobre família,<br>
                     <span>patrimônio e sucessão.</span>
                   </h1>
 
                   <p class="hero__lead">
-                    Encontros e palestras de Débora Denúbila sobre Direito de Família,
-                    Sucessões e Planejamento Patrimonial, com uma abordagem clara e
-                    aplicada à realidade de cada público.
+                    Uma conversa clara e aplicada sobre o que proteger e o que decidir
+                    para o futuro da sua família.
                   </p>
 
                   <a class="btn"
@@ -214,12 +245,6 @@
                     Participar de uma palestra
                     <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
                   </a>
-
-                  <ul class="hero__features hero__features--topics" aria-label="Temas das palestras">
-                    <li>Família</li>
-                    <li>Patrimônio</li>
-                    <li>Sucessão</li>
-                  </ul>
                 </div>
 
                 <div class="hero__media">
@@ -549,43 +574,35 @@
           <picture>
             <source type="image/webp" srcset="assets/img/palestras-debora-900.webp">
             <img src="assets/img/palestras-debora-900.jpg" width="900" height="1125"
-                 alt="Débora Denúbila em um encontro sobre Direito de Família e Sucessões"
+                 alt="Débora Denúbila, advogada e palestrante"
                  loading="lazy" decoding="async">
           </picture>
         </div>
 
         <div class="palestras__content" data-reveal>
-          <h2 class="section__title" id="palestras-title">Palestras e capacitações</h2>
-          <p class="palestras__lead">
-            Débora Denúbila leva o conhecimento jurídico para além do escritório,
-            com encontros que conectam famílias, empresas e patrimônios.
-          </p>
+          <h2 class="palestras__title" id="palestras-title">
+            Venha participar da Palestra Online e Gratuita sobre Planejamento Patrimonial da Família!
+          </h2>
 
-          <ul class="topic-list">
+          <ul class="event-meta" aria-label="Informações da palestra">
             <li>
-              <svg class="icon" aria-hidden="true"><use href="#i-check-square"></use></svg>
-              <div>
-                <h3>Planejamento patrimonial e sucessório</h3>
-                <p>Como organizar o legado e evitar inventários lentos e custosos.</p>
-              </div>
+              <svg class="icon" aria-hidden="true"><use href="#i-calendar"></use></svg>
+              Dias 09 e 10 de dezembro
             </li>
             <li>
-              <svg class="icon" aria-hidden="true"><use href="#i-check-square"></use></svg>
-              <div>
-                <h3>Holding familiar e governança</h3>
-                <p>Estruturas para dar continuidade ao negócio e preservar a harmonia entre as gerações.</p>
-              </div>
+              <svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>
+              Às 20 horas
             </li>
             <li>
-              <svg class="icon" aria-hidden="true"><use href="#i-check-square"></use></svg>
-              <div>
-                <h3>Famílias empresárias</h3>
-                <p>Diálogos sobre sucessão, papéis e decisões que atravessam gerações.</p>
-              </div>
+              <svg class="icon" aria-hidden="true"><use href="#i-video"></use></svg>
+              Ao vivo e totalmente on-line.
             </li>
           </ul>
 
-          <p class="palestras__note">Conteúdo adaptado ao público, ao formato e ao tempo do evento.</p>
+          <p class="palestras__lead">
+            Entre no nosso grupo exclusivo de WhatsApp para receber todas as informações
+            e orientações para participar!
+          </p>
 
           <a class="btn"
              href="https://chat.whatsapp.com/Cjyg97lM4QBKkZlG3AqeLC?s=cl&amp;p=a&amp;iam=2"
